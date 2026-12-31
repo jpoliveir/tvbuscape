@@ -1,7 +1,7 @@
 {
-  "codigo": 8,
-  "versao": "1.7",
+  "codigo": 9,
+  "versao": "1.8",
   "apk": "tv.apk",
-  "sha256": "0d99e9e1687a81573b37e2af4d510755d5579bbe8286923e7922e47597607568",
-  "novidades": "A seta para o lado volta para a categoria e o canal em que você estava."
+  "sha256": "46eeb93589f71c65775647f305febeba28e90631f8c5cf8be2f934e774d76b4e",
+  "novidades": "A programação aparece mais rápido, e a tela avisa quando ela está chegando ou falhou."
 }
