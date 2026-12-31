@@ -1,7 +1,7 @@
 {
-  "codigo": 6,
-  "versao": "1.5",
+  "codigo": 7,
+  "versao": "1.6",
   "apk": "tv.apk",
-  "sha256": "ea667f82839b8cc4ee5fe3b53b4fb262cda2421e24df08e0c61c345988d07b5e",
-  "novidades": "172 canais novos do Brasil e atualização pelo próprio app."
+  "sha256": "f6567708cd3b11745071460ccdb7bf882a51ea8d85a7593fe7984e25738a6b21",
+  "novidades": "Mostra o que está passando e o que vem depois. Correção para CazéTV, GE TV e outros canais novos."
 }
