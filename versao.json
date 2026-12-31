@@ -1,7 +1,7 @@
 {
-  "codigo": 7,
-  "versao": "1.6",
+  "codigo": 8,
+  "versao": "1.7",
   "apk": "tv.apk",
-  "sha256": "f6567708cd3b11745071460ccdb7bf882a51ea8d85a7593fe7984e25738a6b21",
-  "novidades": "Mostra o que está passando e o que vem depois. Correção para CazéTV, GE TV e outros canais novos."
+  "sha256": "0d99e9e1687a81573b37e2af4d510755d5579bbe8286923e7922e47597607568",
+  "novidades": "A seta para o lado volta para a categoria e o canal em que você estava."
 }
